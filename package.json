@@ -1,0 +1,32 @@
+{
+  "name": "topdog-competitor-webwatcher",
+  "version": "1.0.0",
+  "description": "**Autonomous Competitive Intelligence Agent That Self-Improves**",
+  "main": "index.js",
+  "scripts": {
+    "dev:api": "tsx watch api/server.ts",
+    "dev:agent": "tsx watch agent/index.ts",
+    "run:agent": "tsx agent/index.ts",
+    "test:phase1": "tsx scripts/test-phase1.ts",
+    "test:api": "tsx scripts/test-api.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "braintrust": "^3.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}

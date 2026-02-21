@@ -1,0 +1,98 @@
+.signal-card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a3e;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.2s;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.signal-card:hover {
+  border-color: #00ff88;
+  transform: translateY(-2px);
+}
+
+.signal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.signal-competitor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.competitor-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.change-type-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.signal-time {
+  font-size: 12px;
+  color: #666;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.signal-summary {
+  color: #ccc;
+  margin: 12px 0;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.signal-footer {
+  margin-top: 12px;
+}
+
+.score-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.score-label {
+  font-size: 12px;
+  color: #888;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.score-bar {
+  height: 6px;
+  background: #0a0a0f;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+

@@ -1,0 +1,76 @@
+.signal-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.new-signals-indicator {
+  position: sticky;
+  top: 0;
+  background: #00ff88 !important;
+  color: #0a0a0f !important;
+  padding: 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+  z-index: 100;
+  animation: slideDown 0.3s ease-out, pulse 2s infinite;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 255, 136, 0.5);
+  font-family: 'Syne', sans-serif;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.02);
+  }
+}
+
+.signal-feed-empty {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.signal-feed::-webkit-scrollbar {
+  width: 8px;
+}
+
+.signal-feed::-webkit-scrollbar-track {
+  background: #0a0a0f;
+  border-radius: 4px;
+}
+
+.signal-feed::-webkit-scrollbar-thumb {
+  background: #1a1a2e;
+  border-radius: 4px;
+}
+
+.signal-feed::-webkit-scrollbar-thumb:hover {
+  background: #2a2a3e;
+}
+
